@@ -64,25 +64,25 @@ Profile details are saved to the signed-in user's MongoDB document.
 ## 📸 Application Screenshots
 
 ### Login
-![Growvia Login](Screenshot/login.png)
+![Growvia Login](Screenshot/Screenshot%202026-12-08%20143813.png)
 
 ### My Profile
-![My Profile](Screenshot/profile.png)
+![My Profile](Screenshot/Screenshot%202026-12-08%20143440.png)
 
 ### Discover Jobs
-![Discover Jobs](Screenshot/discover-jobs.png)
+![Discover Jobs](Screenshot/Screenshot%202026-12-08%20143256.png)
 
 ### Application Tracker
-![Application Tracker](Screenshot/applications.png)
+![Application Tracker](Screenshot/Screenshot%202026-12-08%20143401.png)
 
 ### ResumeIQ
-![ResumeIQ](Screenshot/resumeiq.png)
+![ResumeIQ](Screenshot/Screenshot%202026-12-08%20143227.png)
 
 ### Career Roadmap
-![Career Roadmap](Screenshot/career-roadmap.png)
+![Career Roadmap](Screenshot/Screenshot%202026-12-08%20142909.png)
 
 ### Career Analytics
-![Career Analytics](Screenshot/career-analytics.png)
+![Career Analytics](Screenshot/Screenshot%202026-12-08%20142454.png)
 
 
 ## 🛠️ Technology Stack
