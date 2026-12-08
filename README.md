@@ -70,25 +70,25 @@ Profile details are saved to the signed-in user's MongoDB document.
 Explore the different features of Growvia through the screenshots below.
 
 ### 1. Login
-![Growvia Login](Screenshot/Screenshot%202026-12-08%20143813.png)
+![Growvia Login](Screenshot/Screenshot%202026-12-08%20142454.png)
 
 ### 2. My Profile
-![My Profile](Screenshot/Screenshot%202026-12-08%20143440.png)
+![My Profile](Screenshot/Screenshot%202026-12-08%20142909.png)
 
 ### 3. Discover Jobs
-![Discover Jobs](Screenshot/Screenshot%202026-12-08%20143401.png)
+![Discover Jobs](Screenshot/Screenshot%202026-12-08%20143227.png)
 
 ### 4. Application Tracker
 ![Application Tracker](Screenshot/Screenshot%202026-12-08%20143256.png)
 
 ### 5. ResumeIQ
-![ResumeIQ](Screenshot/Screenshot%202026-12-08%20143227.png)
+![ResumeIQ](Screenshot/Screenshot%202026-12-08%20143401.png)
 
 ### 6. Career Roadmap
-![Career Roadmap](Screenshot/Screenshot%202026-12-08%20142909.png)
+![Career Roadmap](Screenshot/Screenshot%202026-12-08%20143440.png)
 
 ### 7. Career Analytics
-![Career Analytics](Screenshot/Screenshot%202026-12-08%20142454.png)
+![Career Analytics](Screenshot/Screenshot%202026-12-08%20143813.png)
 
 
 
