@@ -63,6 +63,9 @@ Profile details are saved to the signed-in user's MongoDB document.
 
 ## 📸 Application Screenshots
 
+
+## 📸 Application Screenshots
+
 ### Login
 ![Growvia Login](Screenshot/Screenshot%202026-12-08%20143813.png)
 
@@ -83,6 +86,7 @@ Profile details are saved to the signed-in user's MongoDB document.
 
 ### Career Analytics
 ![Career Analytics](Screenshot/Screenshot%202026-12-08%20142454.png)
+
 
 
 ## 🛠️ Technology Stack
