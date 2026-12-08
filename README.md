@@ -60,11 +60,6 @@ Profile details are saved to the signed-in user's MongoDB document.
 
 ---
 
-
-## 📸 Application Screenshots
-
-
-
 ## 📸 Application Screenshots
 
 Explore the different features of Growvia through the screenshots below.
