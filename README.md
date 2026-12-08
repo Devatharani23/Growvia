@@ -60,6 +60,31 @@ Profile details are saved to the signed-in user's MongoDB document.
 
 ---
 
+
+## 📸 Application Screenshots
+
+### Login
+![Growvia Login](Screenshot/login.png)
+
+### My Profile
+![My Profile](Screenshot/profile.png)
+
+### Discover Jobs
+![Discover Jobs](Screenshot/discover-jobs.png)
+
+### Application Tracker
+![Application Tracker](Screenshot/applications.png)
+
+### ResumeIQ
+![ResumeIQ](Screenshot/resumeiq.png)
+
+### Career Roadmap
+![Career Roadmap](Screenshot/career-roadmap.png)
+
+### Career Analytics
+![Career Analytics](Screenshot/career-analytics.png)
+
+
 ## 🛠️ Technology Stack
 
 | Layer | Technologies |
